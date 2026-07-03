@@ -1,0 +1,23 @@
+# Dependências
+node_modules/
+venv/
+__pycache__/
+
+# Variáveis de ambiente (SENHAS!)
+.env
+.env.local
+config.json
+
+# Arquivos de IDE
+.idea/
+.vscode/
+*.swp
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+build/
+*.log
